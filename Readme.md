@@ -11,7 +11,7 @@ The world's most questionable political detection system.
 
 ### Results
 - IQ < 1: Congratulations! You're a leftist.
-- IQ > 2: You're safe. For now.
+- IQ >= 1: You're safe. For now.
 
 ### Built with
 - Rust 🦀
